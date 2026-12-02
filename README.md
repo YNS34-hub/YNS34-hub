@@ -20,7 +20,7 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://yns34-hub.github.io/antigravity/"><b>SPATIAL PROLOGUE</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/YNS34-hub/aesthetic-vault"><b>AESTHETIC VAULT</b></a>
+  <a href="https://yns34-hub.github.io/aesthetic-vault/"><b>AESTHETIC VAULT</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/YNS34-hub?tab=repositories"><b>INDEX OF WORKS</b></a>
 </p>
@@ -100,25 +100,25 @@
   <tr>
     <td width="50%" valign="top">
       <br />
-      <a href="https://github.com/YNS34-hub/sci-fi-portfolio">
+      <a href="https://yns34-hub.github.io/sci-fi-portfolio/">
         <img src="./assets/preview-scifi.png" width="100%" alt="Sci-Fi Web Works — 10 Original Interactive Worlds" />
       </a>
       <br /><br />
       <b>05 · <a href="https://github.com/YNS34-hub/sci-fi-portfolio">sci-fi-portfolio</a></b> &nbsp; <code>10 WORLDS</code> <code>CANVAS 2D</code> <code>WEB AUDIO</code><br />
       <sub><b>科幻作品集 · Sci-Fi Web Works</b> — Ten original speculative interactive worlds exploring non-linear time, memory calibration, and orbital acoustics.</sub>
       <br />
-      <sub><a href="https://github.com/YNS34-hub/sci-fi-portfolio"><b>Repository</b></a> &nbsp;·&nbsp; <b>More Live Apps:</b> <a href="https://yns34-hub.github.io/one-second/"><code>one-second</code></a> · <a href="https://yns34-hub.github.io/petri/"><code>petri</code></a></sub>
+      <sub><a href="https://yns34-hub.github.io/sci-fi-portfolio/"><b>↗ Launch Anthology</b></a> &nbsp;·&nbsp; <a href="https://github.com/YNS34-hub/sci-fi-portfolio"><b>Repository</b></a> &nbsp;·&nbsp; <a href="https://yns34-hub.github.io/one-second/"><code>one-second</code></a> · <a href="https://yns34-hub.github.io/petri/"><code>petri</code></a></sub>
     </td>
     <td width="50%" valign="top">
       <br />
-      <a href="https://github.com/YNS34-hub/aesthetic-vault">
-        <img src="./assets/preview-studies.png" width="100%" alt="Aesthetic Vault & Research Visual Systems" />
+      <a href="https://yns34-hub.github.io/big-mouth-burger/">
+        <img src="./assets/preview-burger.png" width="100%" alt="Big Mouth Burger — Editorial Campaign & 3D Product Archive" />
       </a>
       <br /><br />
-      <b>06 · <a href="https://github.com/YNS34-hub/aesthetic-vault">aesthetic-vault</a></b> &nbsp; <code>DESIGN TOKENS</code> <code>CURATION</code> <code>JSON / CSS</code><br />
-      <sub><b>Personal Aesthetic System & Curated Archive</b> — Documented color philosophy (warm ivory, deep taupe, muted gold hairlines), Songti typography, and spatial lighting prompts.</sub>
+      <b>06 · <a href="https://github.com/YNS34-hub/big-mouth-burger">big-mouth-burger</a></b> &nbsp; <code>NEXT.JS 16</code> <code>3D CRAFT</code> &amp; <a href="https://yns34-hub.github.io/aesthetic-vault/"><code>aesthetic-vault</code></a><br />
+      <sub><b>大嘴堡情报局 · Big Mouth Burger</b> — 35mm campaign lookbook paired with 3D burger deconstruction; plus <a href="https://yns34-hub.github.io/aesthetic-vault/"><b>Aesthetic Vault</b></a> design tokens.</sub>
       <br />
-      <sub><a href="https://github.com/YNS34-hub/aesthetic-vault"><b>↗ Open Aesthetic Vault</b></a> &nbsp;·&nbsp; <a href="https://github.com/YNS34-hub/big-mouth-burger"><code>big-mouth-burger</code></a></sub>
+      <sub><a href="https://yns34-hub.github.io/big-mouth-burger/"><b>↗ Live Burger</b></a> &nbsp;·&nbsp; <a href="https://yns34-hub.github.io/aesthetic-vault/"><b>↗ Aesthetic Vault</b></a></sub>
     </td>
   </tr>
 </table>
